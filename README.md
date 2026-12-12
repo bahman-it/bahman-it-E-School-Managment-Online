@@ -1,14 +1,13 @@
 <div align="center">
-  <img src="assets/images/logo.webp" alt="City International School (CIS) Logo" width="120" />
+  <img src="logo.webp" alt="City International School (CIS) Logo" width="120" />
   <h1>City International School (CIS) — E-School Management System</h1>
   <h3>قوتابخانه‌ی نێوده‌وڵه‌تی شار • مدرسة المدينة الدولية</h3>
   <p>
-    <a href="#english"><strong>🇬🇧 English</strong></a> •
-    <a href="#kurdish"><strong>☀️ کوردی (Sorani)</strong></a> •
-    <a href="#arabic"><strong>🌙 العربية</strong></a>
+    <a href="#english"><strong>English</strong></a> •
+    <a href="#kurdish"><strong>کوردی (Sorani)</strong></a> •
+    <a href="#arabic"><strong>العربية</strong></a>
   </p>
 </div>
-
 ---
 
 <a id="english"></a>
@@ -148,6 +147,7 @@ php -S localhost:8000
 <div align="center">
   <p>
     Developed by <strong><a href="https://github.com/bahman-it">Bahman IT</a></strong><br/>
+    ده‌توانن لێره‌ بیبینن <strong><a href="http://cis.is-best.net/">cis.com</a></strong><br/>
     © 2026 City International School (CIS). All rights reserved.
   </p>
 </div>
